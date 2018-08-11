@@ -1,7 +1,7 @@
 > This is a demo CI project, which would no longer maintain  
 > You can follow Todo List to create the project
 
-# Git + Travis-CI + hub.docker
+# Todo List For DemoCI (Git + Travis-CI + hub.docker)
 
 - [Stage 1](#stage-1)
     - [1. Start a java project in github](#1-start-a-java-project-in-github)

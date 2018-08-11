@@ -1,16 +1,8 @@
 > This is a demo CI project, which would no longer maintain  
 > You can follow Todo List to create the project
 
-# Todo List For DemoCI (Git + Travis-CI + hub.docker)
-
-- [Stage 1](#stage-1)
-    - [1. Start a java project in github](#1-start-a-java-project-in-github)
-    - [2. Add a CI job in Travis-CI](#2-add-a-ci-job-in-travis-ci)
-    - [3. Add a docker image in hub.docker](#3-add-a-docker-image-in-hubdocker)
-    - [4. ~~Set up rancher in the server~~(too complex to use)](#4-set-up-rancher-in-the-servertoo-complex-to-use)
-    - [5. Setup a local linux server](#5-setup-a-local-linux-server)
-- [Stage 2](#stage-2)
-    - [1. Add the ansible to deploy docker containers](#1-add-the-ansible-to-deploy-docker-containers)
+# Todo List For DemoCI
+> Git + Travis-CI + hub.docker
 
 
 ## Stage 1
